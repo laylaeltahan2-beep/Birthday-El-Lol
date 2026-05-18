@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+  color: white;
+
+  background: radial-gradient(circle, #5a0000, #1a0000);
+  overflow-x: hidden;
+}
+
+/* نقوش قلوب */
+body::before {
+  content: "❤️ 💖 ❤️ 💖 ❤️ 💖 ❤️ 💖 ❤️ 💖";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  font-size: 30px;
+  opacity: 0.05;
+  transform: rotate(-20deg);
+  pointer-events: none;
+}
+
+/* INTRO */
+h1 {
+  margin-top: 70px;
+  font-size: 45px;
+  text-shadow: 0 0 20px red;
+}
+
+.intro-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 4px solid gold;
+  margin-top: 20px;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  background: white;
+  color: darkred;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: gold;
+}
+
+/* QUIZ */
+#options button {
+  display: block;
+  margin: 10px auto;
+  width: 260px;
+}
+
+/* FINAL PHOTOS */
+.final-photos {
+  margin-top: 20px;
+}
+
+.final-photos img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin: 10px;
+
+  border-radius: 15px;
+  border: 4px solid gold;
+  box-shadow: 0 0 15px black;
+
+  animation: pop 1s infinite alternate;
+}
+
+@keyframes pop {
+  from {transform: scale(1);}
+  to {transform: scale(1.08);}
+}
+
+/* FLOATING EMOJIS */
+.floating {
+  position: fixed;
+  bottom: -20px;
+  animation: floatUp linear infinite;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+@keyframes floatUp {
+  0% {transform: translateY(0); opacity: 1;}
+  100% {transform: translateY(-120vh); opacity: 0;}
+}
